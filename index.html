@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09051f">
+  <title>Rahila Babayeva | My Interactive Journey</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="home-page">
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Rahila Babayeva home">
+      <span class="brand-mark">RB</span>
+      <span>Rahila Babayeva</span>
+    </a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav">
+      <span></span><span></span><span></span>
+      <span class="sr-only">Menu</span>
+    </button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="project.html">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero game-shell" aria-labelledby="hero-title">
+      <div class="stars" aria-hidden="true"></div>
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span> Adventure ready</p>
+        <h1 id="hero-title">Rahila's<br><span>Interactive Journey</span></h1>
+        <p class="hero-lede">Information Technology student, curious explorer, and maker of new ideas.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="about.html">Begin the journey <span aria-hidden="true">→</span></a>
+          <a class="button ghost" href="project.html">Explore projects</a>
+        </div>
+      </div>
+
+      <div class="hero-world reveal" aria-label="Rahila illustrated as a futuristic adventurer">
+        <div class="world-ring ring-one"></div>
+        <div class="world-ring ring-two"></div>
+        <figure class="profile-photo">
+          <img src="images/profile.jpeg" alt="Rahila Babayeva" width="698" height="900">
+          <figcaption><span></span> Player portrait</figcaption>
+        </figure>
+        <div class="floating-platform">
+          <svg class="adventurer" viewBox="0 0 380 460" role="img" aria-label="Cute female adventurer Rahila">
+            <defs>
+              <linearGradient id="jacket" x1="0" x2="1">
+                <stop stop-color="#5A62FF"/><stop offset="1" stop-color="#9B5FFF"/>
+              </linearGradient>
+              <linearGradient id="hair" x1="0" y1="0" x2="1" y2="1">
+                <stop stop-color="#4A1E66"/><stop offset="1" stop-color="#16103A"/>
+              </linearGradient>
+            </defs>
+            <ellipse cx="190" cy="422" rx="112" ry="20" fill="#151040" opacity=".7"/>
+            <path d="M120 250c-32 38-42 101-34 142h208c8-41-2-104-34-142-31-37-109-37-140 0z" fill="url(#jacket)" stroke="#C9C8FF" stroke-width="5"/>
+            <path d="M164 252h52l18 72h-88z" fill="#43D9FF"/>
+            <path d="M118 290l-34 72c-8 18 7 35 25 29l67-86z" fill="#8065FF"/>
+            <path d="M262 290l34 72c8 18-7 35-25 29l-67-86z" fill="#8065FF"/>
+            <circle cx="190" cy="178" r="92" fill="#FFBD93"/>
+            <path d="M106 174c-2-69 34-116 84-116 58 0 96 50 84 131-20-9-34-30-40-56-27 31-69 47-128 41z" fill="url(#hair)"/>
+            <path d="M116 184c-20-5-34 7-31 28 3 22 18 32 38 24zm148 0c20-5 34 7 31 28-3 22-18 32-38 24z" fill="#FFBD93"/>
+            <ellipse cx="158" cy="190" rx="9" ry="12" fill="#17152F"/>
+            <ellipse cx="222" cy="190" rx="9" ry="12" fill="#17152F"/>
+            <circle cx="155" cy="186" r="3" fill="#fff"/>
+            <circle cx="219" cy="186" r="3" fill="#fff"/>
+            <path d="M174 230c10 9 22 9 32 0" fill="none" stroke="#B84D65" stroke-width="6" stroke-linecap="round"/>
+            <path d="M150 224c-5 25 10 48 40 48s45-23 40-48c-12 15-25 21-40 21s-28-6-40-21z" fill="#F6A7A3" opacity=".18"/>
+            <path d="M126 388l-10 27h62l-10-27zm88 0l-10 27h62l-10-27z" fill="#17152F"/>
+            <path d="M116 416h62v16h-78c-8 0-10-10-2-15zm88 0h62l18 1c8 5 6 15-2 15h-78z" fill="#3DE1A4"/>
+            <path d="M180 304l10 12 10-12" fill="#FFCC53"/>
+            <circle cx="190" cy="329" r="8" fill="#FFCC53"/>
+          </svg>
+          <div class="floating-spark spark-a"></div>
+          <div class="floating-spark spark-b"></div>
+          <div class="floating-spark spark-c"></div>
+        </div>
+      </div>
+
+      <aside class="hero-status reveal" aria-label="Student profile">
+        <div class="status-heading">
+          <span>Player profile</span>
+          <span class="live-label">LV. 01</span>
+        </div>
+        <div class="status-row"><span>Class</span><strong>IT Explorer</strong></div>
+        <div class="status-row"><span>World</span><strong>ADA University</strong></div>
+        <div class="status-row"><span>Course</span><strong>SITE 1101</strong></div>
+      </aside>
+    </section>
+
+    <section class="portal-grid" aria-label="Explore portfolio">
+      <a class="portal-card purple reveal" href="about.html">
+        <span class="portal-icon" aria-hidden="true">◈</span>
+        <div><p>Chapter 01</p><h2>About my journey</h2></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="portal-card blue reveal" href="project.html">
+        <span class="portal-icon" aria-hidden="true">◆</span>
+        <div><p>Quest log</p><h2>Explore projects</h2></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+      <a class="portal-card green reveal" href="#contact">
+        <span class="portal-icon" aria-hidden="true">●</span>
+        <div><p>Open channel</p><h2>Let's connect</h2></div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </section>
+
+    <section class="contact-panel" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow">Current mission</p>
+        <h2 id="contact-title">Learning, creating,<br>and exploring.</h2>
+      </div>
+      <div class="contact-links">
+        <a href="mailto:rbabayeva26934@ada.edu.az">rbabayeva26934@ada.edu.az</a>
+        <a href="#" data-placeholder="github">GitHub profile <span>— add link later</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Rahila Babayeva</p>
+    <p>Built for SITE 1101</p>
+  </footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
