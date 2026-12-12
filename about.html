@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09051f">
+  <title>About | Rahila's Journey</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="about-page">
+  <div class="noise" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">RB</span><span>Rahila Babayeva</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav"><span></span><span></span><span></span><span class="sr-only">Menu</span></button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a class="active" href="about.html">About</a><a href="project.html">Projects</a><a href="index.html#contact">Contact</a>
+      <a class="github-link" href="https://github.com/Rahilaaa7/rahila-portfolio" target="_blank" rel="noopener noreferrer" aria-label="GitHub repository (opens in a new tab)" title="GitHub repository (opens in a new tab)">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 .297a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.05c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.08 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.48.99.11-.77.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.32.47-2.39 1.24-3.23-.13-.3-.54-1.53.12-3.19 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.89.12 3.19.77.84 1.24 1.91 1.24 3.23 0 4.62-2.8 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.82.58A12 12 0 0 0 12 .297z"/></svg>
+      </a>
+    </nav>
+  </header>
+
+  <main class="adventure">
+    <section class="adventure-header reveal">
+      <div>
+        <p class="eyebrow">Interactive story map</p>
+        <h1>My Adventure</h1>
+      </div>
+      <div class="journey-progress" aria-label="Adventure progress">
+        <div class="progress-copy"><span>Journey progress</span><strong id="progressText">1 / 5</strong></div>
+        <div class="progress-track"><span id="progressBar"></span></div>
+      </div>
+    </section>
+
+    <nav class="stage-nav" aria-label="Adventure stages">
+      <button class="stage-tab active" type="button" data-stage="1"><span>01</span><strong>The Beginning</strong><small>●</small></button>
+      <button class="stage-tab locked" type="button" data-stage="2" disabled><span>02</span><strong>Knowledge World</strong><small>🔒</small></button>
+      <button class="stage-tab locked" type="button" data-stage="3" disabled><span>03</span><strong>Skill Lab</strong><small>🔒</small></button>
+      <button class="stage-tab locked" type="button" data-stage="4" disabled><span>04</span><strong>Project Island</strong><small>🔒</small></button>
+      <button class="stage-tab locked" type="button" data-stage="5" disabled><span>05</span><strong>Beyond Horizon</strong><small>🔒</small></button>
+    </nav>
+
+    <section class="game-frame" tabindex="0" aria-label="Playable adventure game">
+      <div class="game-hud">
+        <div><span class="hud-dot"></span><strong id="stageName">The Beginning</strong></div>
+        <div class="game-hint">Move <kbd>WASD</kbd> / <kbd>ARROWS</kbd> · Interact <kbd>E</kbd> · Jump <kbd>SPACE</kbd></div>
+      </div>
+
+      <div class="stage-view" aria-live="polite">
+        <div class="stage-scene stage-one active" data-panel="1" data-name="The Beginning">
+          <svg class="environment-art" viewBox="0 0 2000 720" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <linearGradient id="startSky" x2="0" y2="1"><stop stop-color="#172258"/><stop offset=".46" stop-color="#703c9b"/><stop offset=".76" stop-color="#fa806e"/><stop offset="1" stop-color="#ffbe72"/></linearGradient>
+              <linearGradient id="startCliff" x2="0" y2="1"><stop stop-color="#80639f"/><stop offset="1" stop-color="#292759"/></linearGradient>
+              <radialGradient id="startSun"><stop stop-color="#fff5c3"/><stop offset=".6" stop-color="#ffc77d"/><stop offset="1" stop-color="#ff886e" stop-opacity="0"/></radialGradient>
+              <linearGradient id="startWater" x2="0" y2="1"><stop stop-color="#55d6d3" stop-opacity=".85"/><stop offset="1" stop-color="#1b648a" stop-opacity=".12"/></linearGradient>
+            </defs>
+            <rect width="2000" height="720" fill="url(#startSky)"/>
+            <g class="far-layer" fill="#ffd7b7" opacity=".55"><path d="M170 125c18-23 51-19 64 1 17-11 38 0 39 15H150c0-8 7-14 20-16zm540-54c16-19 43-16 54 2 13-9 31-1 32 12H680c0-7 6-12 30-14zm690 126c15-20 45-17 55 2 15-10 34-1 35 13h-147c1-8 10-13 57-15z"/>
+              <path d="M0 390 120 284l96 68 123-173 145 197 152-110 133 127 180-176 166 171 170-147 185 157 110-98 120 90v159H0z" fill="#54447f"/>
+              <path d="m0 443 155-115 117 87 108-88 132 107 155-121 144 116 154-87 144 104 138-120 145 108 124-96 128 90v132H0z" fill="#6c5089" opacity=".72"/>
+            </g>
+            <circle class="sun-halo" cx="1570" cy="275" r="205" fill="url(#startSun)"/><circle cx="1570" cy="275" r="70" fill="#ffe2a1"/>
+            <g class="mid-layer">
+              <path d="M0 488c183-70 331-30 470 20 176 64 326 25 506-39 177-63 315-51 468 5 184 68 357 47 556-25v271H0z" fill="#554276"/>
+              <path d="M0 536c173-48 322-18 475 31 189 61 345 22 507-28 189-59 317-42 483 17 185 66 356 44 535-18v182H0z" fill="#3c3968"/>
+              <path d="M0 614c197-60 361-4 548 35 152 31 307 10 453-28 201-53 367-4 536 31 163 34 323 16 463-20v88H0z" fill="url(#startWater)"/>
+              <g fill="#29264f"><path d="M210 531h68v-95h20v95h47v-143h17v143h40v-82h18v82h47v123H210z"/><path d="M1180 513h54V404h19v109h39V371h21v142h46v-92h20v92h63v141h-262z"/></g>
+              <g fill="#ffdb9a" opacity=".65"><path d="M238 464h11v18h-11zm0 38h11v18h-11zm68-89h11v18h-11zm0 42h11v18h-11zm83 43h11v18h-11zM1210 437h11v18h-11zm0 40h11v18h-11zm81-85h11v18h-11zm0 44h11v18h-11zm56 58h11v18h-11z"/></g>
+              <g stroke="#ffdaaa" stroke-width="8" fill="none" opacity=".75"><path d="M750 590c30-52 86-52 116 0m-58 0V518"/><path d="M890 608c22-38 62-38 84 0m-42 0v-52"/></g>
+              <g fill="#26234c"><path d="M690 594c-36-14-35-56-8-72-9-33 20-61 51-49 30-23 69-2 67 31 34 8 41 52 10 70-2 24-23 38-48 30l-36 32-27-33c-4-3-7-6-9-9z"/><path d="M1030 607c-34-12-34-50-8-66-8-31 19-56 48-45 28-21 63-2 62 29 31 8 37 47 9 63-2 22-21 35-44 27l-32 29-25-30c-4-2-7-4-10-7z"/></g>
+            </g>
+            <g class="near-layer" fill="#171c3e" opacity=".9"><path d="M35 650c10-76 21-111 34-151 1 36 7 68 18 98-3-63 5-113 21-150 2 47 11 89 27 126 1-42 12-82 31-117-8 55-4 110 13 164l25 30H35zm1720 13c8-65 19-99 31-131 1 32 7 59 16 84-3-54 4-96 18-128 2 39 9 76 23 107 1-36 11-71 27-102-7 48-3 95 11 141l23 29h-149z"/></g>
+          </svg>
+          <div class="game-ground"></div>
+          <div class="game-platform" style="--x:42%;--y:72%;--w:18%;--h:5%"></div>
+          <div class="game-obstacle crate" style="--x:34%;--y:76%;--w:7%;--h:10%" aria-label="Blocking crate"></div>
+          <button class="game-object story-object" type="button" data-panel-target="beginning" style="--x:22%;--y:68%;" aria-label="Inspect Rahila's story"><span>?</span></button>
+          <button class="game-door" type="button" data-door="2" style="--x:88%;--y:55%;" aria-label="Door to Knowledge World"><span>02</span></button>
+          <article class="info-panel" id="panel-beginning" aria-hidden="true">
+            <button class="panel-close" type="button" aria-label="Close">×</button>
+            <div class="discovery-layout">
+              <img class="discovery-photo" src="images/profile.jpeg" alt="Rahila Babayeva" width="698" height="900">
+              <div><p class="eyebrow">Stage 01 · The Beginning</p><h2>Welcome to My World!</h2>
+                <p class="discovery-lead">Hello! I'm Rahila Babayeva, an Information Technology student at ADA University.</p>
+                <p>I'm someone who enjoys discovering new things, learning new skills, and challenging myself. I am particularly interested in technology because it combines creativity, logical thinking, and problem-solving.</p>
+                <p>I believe that learning is a continuous journey. There is always something new to explore, whether it is a programming language, a different culture, or an interesting idea. Through this adventure, I want to share a little about who I am, what I have learned, and what I hope to achieve in the future.</p>
+                <p>I am also curious and ambitious, and I enjoy reading, watching films and series, and learning Spanish.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="stage-scene stage-two" data-panel="2" data-name="The Knowledge World">
+          <svg class="environment-art" viewBox="0 0 2000 720" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="uniSky" x2="0" y2="1"><stop stop-color="#172958"/><stop offset=".55" stop-color="#4a67a1"/><stop offset="1" stop-color="#f0aa78"/></linearGradient><linearGradient id="uniGlass" x2="1" y2="1"><stop stop-color="#80e4e6"/><stop offset=".45" stop-color="#426fb0"/><stop offset="1" stop-color="#29345f"/></linearGradient><linearGradient id="uniStone" x2="0" y2="1"><stop stop-color="#e4b98e"/><stop offset="1" stop-color="#8d688c"/></linearGradient></defs>
+            <rect width="2000" height="720" fill="url(#uniSky)"/>
+            <g class="far-layer" fill="#d0bbdb" opacity=".55"><path d="M250 145c15-22 46-18 56 1 15-10 34-2 35 13H205c1-8 8-12 45-14zm850-77c17-20 46-16 56 2 14-9 31-1 32 13h-145c1-7 9-12 57-15z"/><path d="M0 430 170 277l131 95 144-183 143 207 141-123 152 157 153-188 161 173 166-130 178 142 154-173 167 144v175H0z" fill="#485487"/></g>
+            <g class="mid-layer">
+              <path d="M345 526V291l101-66 105 66v235zm162 0V226l198-130 198 130v300zm383 0V292l99-64 103 64v234zm215 0V252l147-99 148 99v274z" fill="url(#uniStone)" stroke="#ffe0b0" stroke-width="8"/>
+              <path d="M540 248 705 142l167 106v25H540zm593 22 122-82 121 82v20h-243z" fill="#ffda9d"/>
+              <path d="M395 327h45v82h-45zm98 0h45v82h-45zm90-56h54v89h-54zm85-42h54v89h-54zm85 42h54v89h-54zm100 56h45v82h-45zm98 0h45v82h-45zm158-28h52v86h-52zm91 0h52v86h-52zm100 0h52v86h-52z" fill="#67d5e0" opacity=".9" stroke="#fff0cb" stroke-width="6"/>
+              <path d="M684 526V379c0-42 34-76 76-76s76 34 76 76v147z" fill="#28355f" stroke="#ffdb9b" stroke-width="8"/><path d="M719 526V385c0-23 18-41 41-41s41 18 41 41v141" fill="url(#uniGlass)"/>
+              <path d="M570 532h556l75 55H492z" fill="#c9968e"/><path d="M492 588h710l40 28H450z" fill="#735f87"/>
+              <g fill="#152f4c"><path d="M90 554c4-99 16-143 37-184 1 47 12 86 31 118-2-72 12-126 35-163 2 57 13 108 35 152 2-55 18-102 44-141-13 66-8 137 16 218H90zm1650-10c5-91 15-132 34-170 1 43 11 78 28 107-2-66 11-115 32-149 2 52 12 98 32 138 2-50 16-93 40-129-12 60-7 125 15 199h-181z"/></g>
+              <g fill="#ffda98" opacity=".8"><circle cx="193" cy="365" r="5"/><circle cx="1788" cy="295" r="4"/><circle cx="1510" cy="124" r="5"/></g>
+            </g>
+            <g class="near-layer" fill="#263c56"><path d="M0 620c230-48 366-15 520 18 154 33 315 15 462-10 201-35 365-8 524 20 184 33 345 22 494-8v80H0z"/></g>
+          </svg>
+          <div class="game-ground"></div>
+          <div class="game-obstacle shelf" style="--x:38%;--y:57%;--w:11%;--h:20%" aria-label="Library shelves"></div>
+          <button class="game-object school-object" type="button" data-panel-target="school" style="--x:22%;--y:54%;" aria-label="Visit Rahila's school"><span>SR</span></button>
+          <button class="game-object school-object" type="button" data-panel-target="dim" style="--x:55%;--y:54%;" aria-label="Discover Rahila's DIM exam result"><span>668</span></button>
+          <button class="game-object school-object" type="button" data-panel-target="ada" style="--x:78%;--y:54%;" aria-label="Visit ADA University"><span>ADA</span></button>
+          <button class="game-door" type="button" data-door="3" style="--x:87%;--y:51%;" aria-label="Door to Skill Laboratory"><span>03</span></button>
+          <article class="info-panel education-detail" id="panel-school" aria-hidden="true">
+            <button class="panel-close" type="button" aria-label="Close">×</button>
+            <div class="discovery-layout education-layout">
+              <div class="discovery-emblem" aria-hidden="true"><span>SR</span><small>MY SCHOOL</small></div>
+              <div><p class="eyebrow">Stage 02 · Location 01 · My School</p><h2>Where My Journey Began</h2>
+                <p class="discovery-lead">I completed my school education at Gymnasium named after Suleyman Rustam.</p>
+                <p>My school years were an important part of my educational journey because they helped me build the academic foundation I needed for the future.</p>
+                <p>During this period, I developed my learning habits, strengthened my knowledge, and prepared myself for university entrance examinations.</p>
+              </div>
+            </div>
+          </article>
+          <article class="info-panel education-detail" id="panel-dim" aria-hidden="true">
+            <button class="panel-close" type="button" aria-label="Close">×</button>
+            <div class="discovery-layout education-layout">
+              <div class="discovery-emblem" aria-hidden="true"><span>668</span><small>DIM EXAM</small></div>
+              <div><p class="eyebrow">Stage 02 · Location 02 · An Important Achievement</p><h2>A Milestone in My Education</h2>
+                <p class="discovery-lead">One of the important milestones in my academic journey was achieving a score of 668 in the DIM university entrance examination.</p>
+                <p>This result represented my preparation, effort, and determination. It also helped me take the next step toward my goal of receiving a university education.</p>
+              </div>
+            </div>
+          </article>
+          <article class="info-panel education-detail" id="panel-ada" aria-hidden="true">
+            <button class="panel-close" type="button" aria-label="Close">×</button>
+            <div class="discovery-layout education-layout">
+              <div class="discovery-emblem" aria-hidden="true"><span>ADA</span><small>UNIVERSITY</small></div>
+              <div><p class="eyebrow">Stage 02 · Location 03 · ADA University</p><h2>A New Chapter</h2>
+                <p class="discovery-lead">I am currently studying Information Technology at ADA University.</p>
+                <p>University has opened a new chapter in my life. I am developing my understanding of technology, programming, and different areas of IT. I also have opportunities to work on projects, solve problems, and improve my skills.</p>
+                <p>I see university not only as a place to gain knowledge but also as an opportunity to discover my interests and prepare for my future career.</p>
+                <p>Alongside IT, I am interested in computer science and learning foreign languages.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="stage-scene stage-three" data-panel="3" data-name="The Skill Laboratory">
+          <svg class="environment-art" viewBox="0 0 2000 720" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="labBg" x2="0" y2="1"><stop stop-color="#17113e"/><stop offset=".65" stop-color="#202d68"/><stop offset="1" stop-color="#10152f"/></linearGradient><linearGradient id="labGlass" x2="1" y2="1"><stop stop-color="#66f3e5" stop-opacity=".65"/><stop offset="1" stop-color="#4b72d4" stop-opacity=".1"/></linearGradient></defs>
+            <rect width="2000" height="720" fill="url(#labBg)"/>
+            <g class="far-layer" stroke="#4dd8e4" opacity=".2"><path d="M0 104h2000M0 174h2000M0 244h2000M0 314h2000M0 384h2000M0 454h2000M220 0v500M450 0v500M680 0v500M910 0v500M1140 0v500M1370 0v500M1600 0v500M1830 0v500" stroke-width="2"/><path d="M0 0h2000v500H0z" fill="none" stroke="#9e70ff" stroke-width="12"/></g>
+            <g class="mid-layer">
+              <path d="M115 82h420v250H115z" rx="18" fill="#151d4a" stroke="#5acde4" stroke-width="9"/><path d="M136 104h378v205H136z" fill="url(#labGlass)"/>
+              <path d="M170 254c50-90 77-10 119-73 46-69 82 44 137-43" fill="none" stroke="#89f8dc" stroke-width="9"/><circle cx="170" cy="254" r="9" fill="#fff"/><circle cx="426" cy="138" r="9" fill="#fff"/>
+              <path d="M690 493V179h370v314" fill="#1b2858" stroke="#7886de" stroke-width="10"/><path d="M724 213h302v220H724z" fill="#171a45" stroke="#53e6ff" stroke-width="5"/><circle cx="875" cy="324" r="65" fill="none" stroke="#59e9db" stroke-width="7" stroke-dasharray="14 12"/><circle cx="875" cy="324" r="24" fill="#7b67ff"/><path d="M875 235v38m0 102v38m-89-89h38m102 0h38" stroke="#ff8bc3" stroke-width="7"/>
+              <path d="M1227 468V126h523v342" fill="#17204d" stroke="#7c6de0" stroke-width="10"/><rect x="1260" y="158" width="458" height="237" rx="16" fill="#182956" stroke="#55d9e8" stroke-width="5"/>
+              <g fill="#60f4d0"><rect x="1295" y="194" width="80" height="62" rx="10"/><rect x="1396" y="194" width="80" height="62" rx="10"/><rect x="1497" y="194" width="80" height="62" rx="10"/><rect x="1598" y="194" width="80" height="62" rx="10"/></g>
+              <g fill="#8b78ff"><rect x="1295" y="280" width="80" height="78" rx="10"/><rect x="1396" y="280" width="80" height="78" rx="10"/><rect x="1497" y="280" width="80" height="78" rx="10"/><rect x="1598" y="280" width="80" height="78" rx="10"/></g>
+              <path d="M0 500h2000v220H0z" fill="#151a3c"/><path d="M0 545h2000M0 603h2000M0 661h2000" stroke="#4bd8dd" stroke-width="3" opacity=".32"/>
+              <g fill="#f3a55d"><circle cx="570" cy="182" r="8"/><circle cx="1110" cy="116" r="7"/><circle cx="1840" cy="208" r="9"/></g>
+            </g>
+            <g class="near-layer" fill="#0c1230"><path d="M0 626h2000v94H0z"/></g>
+          </svg>
+          <div class="game-ground"></div>
+          <div class="game-obstacle lab-block" style="--x:43%;--y:65%;--w:13%;--h:15%" aria-label="Laboratory bench"></div>
+          <button class="game-object skill-object" type="button" data-panel-target="python" style="--x:18%;--y:60%;" aria-label="Inspect the Python coding station"><span>PY</span></button>
+          <button class="game-object skill-object" type="button" data-panel-target="excel" style="--x:35%;--y:48%;" aria-label="Inspect the Excel station"><span>XLS</span></button>
+          <button class="game-object skill-object" type="button" data-panel-target="problem-solving" style="--x:67%;--y:48%;" aria-label="Inspect the logic puzzle station"><span>Σ</span></button>
+          <button class="game-object skill-object" type="button" data-panel-target="languages" style="--x:80%;--y:65%;" aria-label="Inspect the language learning station"><span>ABC</span></button>
+          <button class="game-door" type="button" data-door="4" style="--x:88%;--y:53%;" aria-label="Door to Project Island"><span>04</span></button>
+          <article class="info-panel skill-detail" id="panel-python" aria-hidden="true"><button class="panel-close" type="button" aria-label="Close">×</button><div class="discovery-layout"><div class="skill-icon-large">PY</div><div><p class="eyebrow">Skill station 01 · Programming</p><h2>Exploring Programming with Python</h2><p class="discovery-lead">Python is one of the programming languages I have been learning.</p><p>Through Python, I have explored programming fundamentals such as variables, data types, conditions, loops, strings, and lists.</p><p>Learning Python has helped me understand how instructions are written and how problems can be divided into smaller steps. I enjoy the logical side of programming because even a small piece of code can produce an interesting result.</p><p>I am still developing my programming abilities and looking forward to learning more.</p></div></div></article>
+          <article class="info-panel skill-detail" id="panel-excel" aria-hidden="true"><button class="panel-close" type="button" aria-label="Close">×</button><div class="discovery-layout"><div class="skill-icon-large excel-icon">XLS</div><div><p class="eyebrow">Skill station 02 · Technical tools</p><h2>Working with Data</h2><p class="discovery-lead">I have also been developing my skills in Microsoft Excel.</p><p>I have explored formulas and functions that help organize, calculate, and analyze information.</p><p>Working with functions such as IF, COUNTIF, SUMIF, VLOOKUP, and XLOOKUP has helped me understand how Excel can make working with data more efficient.</p><p>I find it interesting how the right formula can turn a complicated task into a much simpler one.</p></div></div></article>
+          <article class="info-panel skill-detail" id="panel-problem-solving" aria-hidden="true"><button class="panel-close" type="button" aria-label="Close">×</button><div class="discovery-layout"><div class="skill-icon-large logic-icon">Σ</div><div><p class="eyebrow">Skill station 03 · Thinking tools</p><h2>Thinking Step by Step</h2><p class="discovery-lead">Logical thinking is an important part of my learning experience, especially in Information Technology.</p><p>I enjoy understanding how things work, identifying problems, and finding ways to solve them. Programming exercises and university projects have given me opportunities to practice breaking problems into smaller steps and developing solutions.</p><p>For me, problem-solving is not always about finding the answer immediately. It is also about experimenting, learning from mistakes, and improving my approach.</p></div></div></article>
+          <article class="info-panel skill-detail" id="panel-languages" aria-hidden="true"><button class="panel-close" type="button" aria-label="Close">×</button><div class="discovery-layout"><div class="skill-icon-large language-icon">ABC</div><div><p class="eyebrow">Skill station 04 · Languages</p><h2>Discovering New Languages</h2><p class="discovery-lead">Learning languages is another area that interests me. I am currently interested in improving my Spanish because I enjoy discovering different languages and cultures.</p><p>I believe that learning a language is more than memorizing vocabulary and grammar. It also allows us to understand different perspectives, communicate with more people, and explore new cultures.</p><p>Becoming fluent in Spanish is one of my future goals.</p></div></div></article>
+        </div>
+
+        <div class="stage-scene stage-four" data-panel="4" data-name="The Project Island">
+          <svg class="environment-art" viewBox="0 0 2000 720" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="islandSky" x2="0" y2="1"><stop stop-color="#1b3270"/><stop offset=".5" stop-color="#7950a1"/><stop offset="1" stop-color="#ff987e"/></linearGradient><linearGradient id="sea" x2="0" y2="1"><stop stop-color="#41c5d0"/><stop offset="1" stop-color="#164779"/></linearGradient><linearGradient id="islandGrass" x2="0" y2="1"><stop stop-color="#65d39d"/><stop offset="1" stop-color="#267b78"/></linearGradient></defs>
+            <rect width="2000" height="720" fill="url(#islandSky)"/>
+            <g class="far-layer" fill="#39467d"><path d="M0 390 162 226l130 123 175-197 170 198 143-138 155 169 180-216 178 196 186-151 210 173 177-132 134 121v175H0z"/><path d="M0 472c204-50 354-10 531 29 150 34 320 22 464-19 185-52 337-38 500 10 173 52 342 43 505-9v237H0z" fill="#326b85"/></g>
+            <path d="M0 518c245-55 430 38 638 28 175-9 303-84 481-65 180 19 307 111 481 96 147-12 271-61 400-42v185H0z" fill="url(#sea)"/>
+            <g class="mid-layer">
+              <path d="M78 546c42-99 173-137 296-95 61-87 222-99 306-14 123-30 255 20 284 109-111 48-740 61-886 0z" fill="url(#islandGrass)" stroke="#b6f1c0" stroke-width="8"/>
+              <path d="M820 497c45-87 174-124 287-82 58-78 207-88 283-12 113-27 235 19 262 96-104 43-681 54-832-2z" fill="#71c99d" stroke="#c3efad" stroke-width="8"/>
+              <path d="M1430 548c38-76 147-109 245-72 51-69 179-77 245-10 99-24 204 17 228 84-91 38-594 47-718-2z" fill="#58b890" stroke="#b4edaf" stroke-width="7"/>
+              <path d="M225 550c70-20 178-12 268 0m-194-32 94-35 91 35m424 6c79-18 167-8 232 6m-157-43 73-25 73 25m450 48c59-13 120-7 168 5" fill="none" stroke="#d7f0b2" stroke-width="7" stroke-linecap="round"/>
+              <g fill="#f0d19a"><path d="M383 480v-89h112v89zm-17-89 74-82 75 82z"/><path d="M1060 433V351h98v82zm-16-82 65-68 66 68z"/><path d="M1656 492v-70h83v70zm-14-70 55-56 56 56z"/></g>
+              <g stroke="#ffdb9b" stroke-width="6"><path d="M436 480v-45h33v45m626-47v-39h32v39m587 59v-36h27v36"/></g>
+              <g fill="#234f69"><path d="M152 530c7-62 16-93 31-122 1 29 7 56 19 79-2-48 6-86 21-112 2 43 9 82 23 115 1-40 12-74 29-104-9 49-6 97 12 144H152zm574 0c6-53 14-81 27-106 1 25 6 48 16 68-2-41 5-74 18-96 2 37 8 70 20 98 1-34 10-64 25-90-8 42-5 83 11 124H726z"/></g>
+              <g fill="#fff1ba" opacity=".9"><circle cx="321" cy="439" r="6"/><circle cx="1218" cy="392" r="5"/><circle cx="1764" cy="457" r="6"/></g>
+            </g>
+            <g class="near-layer" stroke="#8ce5dc" stroke-width="5" opacity=".55"><path d="M0 637c206-49 392 27 587 8 176-17 276-75 435-56 171 21 281 88 448 69 189-21 317-71 530-27"/></g>
+          </svg>
+          <div class="game-ground island-ground"></div>
+          <button class="game-object project-object" type="button" data-panel-target="logic" style="--x:18%;--y:66%;" aria-label="Inspect Logic Gates project"><span>1</span></button>
+          <button class="game-object project-object" type="button" data-panel-target="hour" style="--x:49%;--y:58%;" aria-label="Inspect Hour of Code project"><span>2</span></button>
+          <button class="game-object project-object" type="button" data-panel-target="robot" style="--x:76%;--y:66%;" aria-label="Inspect Robotics project"><span>3</span></button>
+          <button class="game-door" type="button" data-door="5" style="--x:91%;--y:53%;" aria-label="Door to Beyond the Horizon"><span>05</span></button>
+          <article class="info-panel project-discovery" id="panel-logic" aria-hidden="true"><button class="panel-close" type="button" aria-label="Close">×</button><div class="discovery-layout"><img class="discovery-photo project-discovery-photo" src="images/project1.jpeg" alt="Rahila and teammates during the Logic Gates project" width="1599" height="1474"><div><p class="eyebrow">Project 01 · Digital systems</p><h2>Understanding Digital Logic</h2><p class="discovery-lead">In this project, I explored three basic digital logic gates: AND, OR, and NOT.</p><p>I created and demonstrated how these gates work by examining their inputs and outputs. Each gate follows a different logical rule, which determines its output depending on the input values.</p><p>Through this project, I learned more about the foundations of digital logic and how simple logical operations are important in computing.</p><h3>What I learned</h3><ul><li>How AND, OR, and NOT gates operate.</li><li>How input values determine outputs.</li><li>The basic principles of digital logic.</li></ul></div></div></article>
+          <article class="info-panel project-discovery" id="panel-hour" aria-hidden="true"><button class="panel-close" type="button" aria-label="Close">×</button><div class="discovery-layout"><img class="discovery-photo project-discovery-photo" src="images/hour of ai.jpeg" alt="Hour of Code students holding completion certificates" width="4000" height="3000"><div><p class="eyebrow">Project 02 · Learning together</p><h2>Sharing the Basics of Programming</h2><p class="discovery-lead">For this project, I had the opportunity to introduce schoolchildren to basic programming and algorithmic thinking.</p><p>My goal was to make programming easier to understand by explaining simple instructions and showing how algorithms work. Instead of treating coding as something complicated, I wanted to introduce it in a way that beginners could follow.</p><p>This experience helped me understand the importance of communication and explaining technical ideas in simple language.</p><h3>What I learned</h3><ul><li>How to explain programming concepts to beginners.</li><li>How algorithms help organize instructions.</li><li>The importance of patience and clear communication when teaching.</li></ul></div></div></article>
+          <article class="info-panel project-discovery" id="panel-robot" aria-hidden="true"><button class="panel-close" type="button" aria-label="Close">×</button><div class="discovery-layout"><img class="discovery-photo project-discovery-photo" src="images/robotics.jpeg" alt="Small robot following a black line" width="1304" height="833"><div><p class="eyebrow">Project 03 · Robotics</p><h2>Bringing Code to Life</h2><p class="discovery-lead">In this project, I wrote code for a robot designed to follow a black line.</p><p>The robot used its sensors to detect the line and moved according to the instructions in the program. Based on what it detected, its movement could be adjusted to help it follow the path.</p><p>This project allowed me to see how programming can control something in the physical world. It was interesting to connect code, sensors, and robot movement in one practical activity.</p><h3>What I learned</h3><ul><li>How code can control a physical robot.</li><li>How sensors help robots detect their surroundings.</li><li>How programming instructions affect movement.</li><li>The importance of testing and improving code.</li></ul></div></div></article>
+        </div>
+
+        <div class="stage-scene stage-five" data-panel="5" data-name="Beyond the Horizon">
+          <svg class="environment-art" viewBox="0 0 2000 720" preserveAspectRatio="none" aria-hidden="true">
+            <defs><linearGradient id="horizonSky" x2="0" y2="1"><stop stop-color="#10163c"/><stop offset=".48" stop-color="#413779"/><stop offset=".78" stop-color="#d36a87"/><stop offset="1" stop-color="#ffb16d"/></linearGradient><radialGradient id="horizonGlow"><stop stop-color="#ffdb9a"/><stop offset=".35" stop-color="#ee8a93" stop-opacity=".8"/><stop offset="1" stop-color="#ee8a93" stop-opacity="0"/></radialGradient><linearGradient id="horizonMountain" x2="0" y2="1"><stop stop-color="#6e6291"/><stop offset="1" stop-color="#28325d"/></linearGradient></defs>
+            <rect width="2000" height="720" fill="url(#horizonSky)"/>
+            <g class="far-layer" fill="#fff0c1"><circle cx="170" cy="110" r="3"/><circle cx="330" cy="198" r="2"/><circle cx="515" cy="88" r="4"/><circle cx="720" cy="154" r="2"/><circle cx="930" cy="82" r="3"/><circle cx="1100" cy="174" r="2"/><circle cx="1300" cy="90" r="4"/><circle cx="1490" cy="160" r="3"/><circle cx="1710" cy="84" r="2"/><circle cx="1880" cy="184" r="4"/><path d="m245 265 18-53 18 53-18-17zm573-82 12-35 12 35-12-11zm775 89 17-48 17 48-17-15z"/></g>
+            <circle cx="1510" cy="382" r="244" fill="url(#horizonGlow)"/><circle cx="1510" cy="382" r="79" fill="#ffd59a"/>
+            <g class="mid-layer">
+              <path d="M0 472 176 351l142 78 193-211 194 228 166-142 178 177 204-235 199 233 190-128 156 129 202-174v414H0z" fill="#514677"/>
+              <path d="m0 540 192-112 140 71 170-144 180 147 188-102 166 119 195-159 182 148 205-103 184 126 198-142v331H0z" fill="url(#horizonMountain)"/>
+              <path d="M0 591c175-50 312-19 472 30 157 48 285 34 434-13 186-59 337-37 497 14 204 65 391 40 597-15v113H0z" fill="#252c55"/>
+              <path d="M120 596c89-28 188-18 280 10m271-6c87-28 176-22 257 1m344-4c101-34 187-23 280 7m183-17c62-16 122-14 183 3" fill="none" stroke="#75c7c0" stroke-width="6" opacity=".72"/>
+              <g fill="#2f264e"><path d="M420 583c-8-104 9-168 44-220 0 70 19 122 48 164-12-95 5-179 43-242-4 96 21 189 67 280H420zm785 5c-8-84 6-137 34-180 0 57 15 100 39 134-9-77 4-146 35-198-3 79 17 155 55 230h-163z"/></g>
+              <path d="M100 672c200-25 380 4 557 0m481-10c178-22 333 7 472 9m-1310-34 103-11m868-5 92 8" stroke="#f8cc8d" stroke-width="5" stroke-linecap="round" opacity=".56"/>
+            </g>
+            <g class="near-layer" fill="#161c3d"><path d="M0 675h2000v45H0z"/></g>
+          </svg>
+          <div class="game-ground horizon-ground"></div>
+          <div class="game-obstacle star-rock" style="--x:42%;--y:74%;--w:9%;--h:10%" aria-label="Crystal obstacle"></div>
+          <button class="game-object horizon-object" type="button" data-panel-target="books" style="--x:18%;--y:62%;" aria-label="Discover Rahila's interest in reading"><span>▤</span></button>
+          <button class="game-object horizon-object" type="button" data-panel-target="movies" style="--x:40%;--y:58%;" aria-label="Discover Rahila's favorite movies and series"><span>▶</span></button>
+          <button class="game-object horizon-object" type="button" data-panel-target="cultures" style="--x:64%;--y:62%;" aria-label="Discover Rahila's interest in languages and cultures"><span>ABC</span></button>
+          <button class="game-object horizon-object" type="button" data-panel-target="goals" style="--x:82%;--y:58%;" aria-label="Discover Rahila's future goals"><span>✦</span></button>
+          <button class="game-door final-door" type="button" data-door="complete" style="--x:88%;--y:54%;" aria-label="Complete the journey"><span>★</span></button>
+          <article class="info-panel horizon-detail" id="panel-books" aria-hidden="true">
+            <button class="panel-close" type="button" aria-label="Close">×</button>
+            <div class="discovery-layout">
+              <div class="horizon-art" aria-hidden="true"><span>✦</span><span>✧</span><span>▤</span></div>
+              <div><p class="eyebrow">Stage 05 · Location 01 · Books and Stories</p><h2>A Love for Reading</h2>
+                <p class="discovery-lead">Reading books is one of my interests.</p>
+                <p>I enjoy discovering different stories, ideas, and perspectives through books. Reading gives me an opportunity to explore subjects beyond my everyday experiences and learn something new.</p>
+              </div>
+            </div>
+          </article>
+          <article class="info-panel horizon-detail" id="panel-movies" aria-hidden="true">
+            <button class="panel-close" type="button" aria-label="Close">×</button>
+            <div class="discovery-layout">
+              <div class="horizon-art" aria-hidden="true"><span>✦</span><span>✧</span><span>▶</span></div>
+              <div><p class="eyebrow">Stage 05 · Location 02 · Movies and Series</p><h2>Stories on the Screen</h2>
+                <p class="discovery-lead">I enjoy watching movies and television series. One of my favorite series is <em>Breaking Bad</em>.</p>
+                <p>I find interesting stories, memorable characters, and unexpected developments especially enjoyable.</p>
+                <p>Movies and series are also a way for me to relax and experience different perspectives and storytelling styles.</p>
+              </div>
+            </div>
+          </article>
+          <article class="info-panel horizon-detail" id="panel-cultures" aria-hidden="true">
+            <button class="panel-close" type="button" aria-label="Close">×</button>
+            <div class="discovery-layout">
+              <div class="horizon-art" aria-hidden="true"><span>✦</span><span>✧</span><span>ABC</span></div>
+              <div><p class="eyebrow">Stage 05 · Location 03 · Languages and Cultures</p><h2>Exploring the World</h2>
+                <p class="discovery-lead">I am interested in learning Spanish and discovering different cultures.</p>
+                <p>I would love to become fluent in Spanish because it would allow me to communicate with more people and experience different parts of the world in a new way.</p>
+                <p>I also enjoy the idea of exploring how people live, communicate, and see the world in different countries.</p>
+              </div>
+            </div>
+          </article>
+          <article class="info-panel horizon-detail" id="panel-goals" aria-hidden="true">
+            <button class="panel-close" type="button" aria-label="Close">×</button>
+            <div class="discovery-layout">
+              <div class="horizon-art" aria-hidden="true"><span>✦</span><span>✧</span><span>◎</span></div>
+              <div><p class="eyebrow">Stage 05 · Location 04 · My Future Goals</p><h2>Beyond the Horizon</h2>
+                <p class="discovery-lead">I have many goals that I hope to work toward in the future.</p>
+                <p>I would like to participate in exchange programs, continue my education abroad, and eventually pursue a master's degree in another country.</p>
+                <p>I also want to learn additional programming languages, improve my technical abilities, and become fluent in Spanish.</p>
+                <p>Another dream of mine is to visit many countries, discover new cultures, and gain experiences that help me grow both personally and academically.</p>
+                <p>I know that reaching these goals takes time and effort, but I see every new skill and experience as another step forward.</p>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="game-player" id="gamePlayer" aria-label="Rahila, the player character">
+          <div class="player-shadow"></div>
+          <svg class="player-art" viewBox="0 0 200 280" role="img" aria-label="Rahila, the female adventurer">
+            <defs>
+              <linearGradient id="heroHair" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#382459"/><stop offset=".55" stop-color="#1a1638"/><stop offset="1" stop-color="#624274"/></linearGradient>
+              <linearGradient id="heroCoat" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#5a67dd"/><stop offset=".55" stop-color="#7a53c4"/><stop offset="1" stop-color="#3c3a83"/></linearGradient>
+              <linearGradient id="heroScarf" x1="0" x2="1"><stop stop-color="#35e4d1"/><stop offset="1" stop-color="#8cf6df"/></linearGradient>
+              <linearGradient id="heroBoot" x1="0" x2="1"><stop stop-color="#23355d"/><stop offset="1" stop-color="#111a39"/></linearGradient>
+              <radialGradient id="heroCheek"><stop stop-color="#f18f91" stop-opacity=".65"/><stop offset="1" stop-color="#f18f91" stop-opacity="0"/></radialGradient>
+              <filter id="heroGlow"><feGaussianBlur stdDeviation="3" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+            </defs>
+            <ellipse cx="100" cy="267" rx="57" ry="9" fill="#080b22" opacity=".42"/>
+            <g class="hero-backpack"><path d="M43 112c-13 4-19 17-18 39l7 55 32 3 6-81z" fill="#e76d75" stroke="#ffd19e" stroke-width="4"/><path d="M31 143h37" stroke="#ffcf91" stroke-width="5"/><path d="M37 122c5-9 17-15 28-11" fill="none" stroke="#ffd19e" stroke-width="5" stroke-linecap="round"/></g>
+            <g class="hero-legs"><path d="m77 198-5 39-12 19 8 8 29-9 4-48zm41 0 6 39 15 17-8 10-31-8-3-47z" fill="#26355e" stroke="#b5bdff" stroke-width="3"/><path d="M58 249c-8 1-15 9-15 18v8h57v-11c0-7-6-13-14-13H58zm60 0c-7 1-12 7-12 14v12h62v-9c0-8-8-15-16-15h-34z" fill="url(#heroBoot)" stroke="#55e4d4" stroke-width="4"/><path d="M51 267h42m21 0h44" stroke="#d5ddff" stroke-width="3" opacity=".8"/></g>
+            <g class="hero-coat">
+              <path d="M71 105c-19 8-30 23-34 51l-10 50 31 13 18-45 7 54h57l5-54 19 45 29-15-13-51c-7-26-17-41-38-48z" fill="url(#heroCoat)" stroke="#c4caff" stroke-width="4"/>
+              <path d="M75 111c3 24 11 42 25 53 14-11 23-29 26-53l-25-8z" fill="url(#heroScarf)" stroke="#c4fff2" stroke-width="3"/>
+              <path d="m98 159-9 14 12 12 11-12-9-14m-11 26-8 40m25-40 9 40" fill="none" stroke="#ffd17f" stroke-width="4" stroke-linecap="round"/>
+              <path d="M46 159 32 202m124-43 15 43" stroke="#e0e1ff" stroke-width="6" stroke-linecap="round"/>
+              <path d="M39 198c-8 9-6 18 4 21l8-5-3-15m123-1c9 8 9 17-1 22l-9-4 2-15" fill="#ffbd93" stroke="#ffe2c5" stroke-width="3"/>
+              <path d="M73 221h53" stroke="#232b64" stroke-width="6"/><path d="M96 212h18v17H96z" fill="#ffe187" stroke="#fff2bd" stroke-width="3"/>
+            </g>
+            <g class="hero-neck"><path d="M84 91h32v30c-8 11-23 11-32 0z" fill="#efb18f"/></g>
+            <g class="hero-head">
+              <path d="M52 56c0-34 20-51 49-51s48 19 48 53v25c0 31-19 49-49 49S52 114 52 83z" fill="url(#heroHair)"/>
+              <path d="M65 45c3-17 18-27 36-27 24 0 39 17 39 43v28c0 25-16 41-40 41S60 113 60 88V59c0-6 1-11 5-14z" fill="#ffc39d" stroke="#f5d1b3" stroke-width="2"/>
+              <path d="M53 72c-9-29 5-56 31-64 25-8 55 2 67 26 6 11 4 28 0 42-8-3-15-13-20-26-15 13-34 18-56 14-2 13-9 23-20 31z" fill="url(#heroHair)" stroke="#a284bb" stroke-width="3"/>
+              <path d="M61 78c-18-9-24 6-18 20 4 8 11 12 20 10m81-30c18-9 24 6 18 20-4 8-11 12-20 10" fill="#ffc39d" stroke="#f5d1b3" stroke-width="3"/>
+              <path d="M76 78c6-5 15-5 21 0m21 0c6-5 15-5 21 0" fill="none" stroke="#573659" stroke-width="4" stroke-linecap="round"/>
+              <ellipse cx="87" cy="89" rx="4" ry="7" fill="#25233d"/><ellipse cx="126" cy="89" rx="4" ry="7" fill="#25233d"/>
+              <circle cx="86" cy="87" r="1.8" fill="#fff"/><circle cx="125" cy="87" r="1.8" fill="#fff"/>
+              <ellipse cx="77" cy="101" rx="12" ry="7" fill="url(#heroCheek)"/><ellipse cx="137" cy="101" rx="12" ry="7" fill="url(#heroCheek)"/>
+              <path d="M97 105c3 3 7 3 10 0m-12 12c6 7 15 7 22 0" fill="none" stroke="#ad5268" stroke-width="3" stroke-linecap="round"/>
+              <path d="M60 59c-8 27-9 58-1 85 5 15 15 27 26 35-10-25-13-52-10-80-9-12-14-25-15-40zm83-14c8 28 7 59 2 88-3 17-13 32-26 43 11-27 13-55 10-81 9-12 13-29 14-50z" fill="url(#heroHair)" stroke="#8b6aa2" stroke-width="2"/>
+              <path d="M143 43c8 31 10 72 3 104-3 12-9 22-18 30 17-5 29-18 34-38 7-28 5-61-4-84z" fill="#2c1e49"/>
+            </g>
+            <g class="hero-accessory" filter="url(#heroGlow)"><path d="M145 58c18 0 26 10 26 27 0 16-8 25-26 25" fill="none" stroke="#70eddf" stroke-width="4"/><circle cx="169" cy="86" r="5" fill="#fff1af"/></g>
+            <g class="hero-arm"><path d="M53 127c-12 16-18 34-25 55" fill="none" stroke="#6565c7" stroke-width="14" stroke-linecap="round"/><path d="M28 178c-10 4-13 14-5 21 7 7 17 2 19-7" fill="#ffc39d" stroke="#f5d1b3" stroke-width="3"/></g>
+            <path d="M100 133v17" stroke="#ffd579" stroke-width="5" filter="url(#heroGlow)"/>
+          </svg>
+        </div>
+        <div class="discovery-flash" id="discoveryFlash" aria-hidden="true"></div>
+        <div class="interaction-prompt" id="interactionPrompt" aria-live="polite"></div>
+      </div>
+
+      <div class="game-mobile-controls" aria-label="Mobile game controls">
+        <div class="d-pad">
+          <button type="button" data-control="up" aria-label="Move up">▲</button>
+          <button type="button" data-control="left" aria-label="Move left">◀</button>
+          <button type="button" data-control="down" aria-label="Move down">▼</button>
+          <button type="button" data-control="right" aria-label="Move right">▶</button>
+        </div>
+        <button class="jump-button" type="button" id="mobileJump" aria-label="Jump">J</button>
+        <button class="interact-button" type="button" id="mobileInteract" aria-label="Interact">E</button>
+      </div>
+      <section class="game-intro open" id="gameIntro" aria-hidden="false" role="dialog" aria-modal="true" aria-labelledby="gameIntroTitle">
+        <div class="intro-card">
+          <p class="eyebrow">A personal adventure · 5 worlds</p>
+          <h2 id="gameIntroTitle">Welcome to Rahila's World!</h2>
+          <p>Explore different places, complete small challenges, and discover my story, education, skills, projects, and dreams.</p>
+          <p>This is a journey through my life as an Information Technology student—move around, find the clues, and interact to learn about me.</p>
+          <div class="intro-controls"><span><kbd>WASD</kbd> or <kbd>← ↑ ↓ →</kbd> Move</span><span><kbd>SHIFT</kbd> Run</span><span><kbd>E</kbd> Discover</span><span><kbd>SPACE</kbd> Jump</span><span>Touchscreen? Use the on-screen arrows, J and E buttons.</span></div>
+          <button class="button primary" id="startGame" type="button">Start exploring <span aria-hidden="true">→</span></button>
+        </div>
+      </section>
+      <section class="stage-recap" id="stageRecap" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="recapTitle">
+        <div class="recap-card">
+          <p class="eyebrow" id="recapEyebrow">Discovery complete</p>
+          <h2 id="recapTitle">What you discovered</h2>
+          <div class="recap-copy" id="recapText"></div>
+          <button class="button primary" id="recapContinue" type="button">Continue to next world <span aria-hidden="true">→</span></button>
+          <a class="button primary" id="recapHome" href="index.html" hidden>BACK TO HOME <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+    </section>
+
+    <div class="stage-controls">
+      <button class="button ghost" id="prevStage" type="button" disabled>← Previous stage</button>
+      <div class="stage-dots" aria-label="Stage position"><span class="active"></span><span></span><span></span><span></span><span></span></div>
+      <button class="button primary" id="doorContinue" type="button" disabled>Find the door →</button>
+    </div>
+
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>
